@@ -1,1 +1,4 @@
 # Fisa9 GitLens
+
+## Descriere
+Proiect demonstrativ pentru Fisa de lucru nr. 9 - GitLens in VS Code.
